@@ -33,7 +33,7 @@ const App = () => {
   if (userData.length > 0) {
     printUserData = userData.map((elem) => {
       return (
-        <div key={elem.id}>
+        <div key={elem.id} >
           <Card
             elem={elem}
             url={`https://picsum.photos/id/${elem.id}/500/500`}
@@ -60,7 +60,7 @@ const App = () => {
     <div className="flex flex-col items-center min-h-screen lg:px-20">
       <h1 className="text-4xl font-bold my-4">Image Gallery</h1>
 
-      <div className="flex flex-wrap gap-x-12 gap-y-5 px-10 py-5 h-[80%]">
+      <div className="flex flex-wrap lg:gap-x-12 gap-x-8 gap-y-5 px-10 py-5 h-[80%]">
         {printUserData}
       </div>
 
