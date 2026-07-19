@@ -101,7 +101,7 @@ npm run build
 
 ## 👨‍💻 Connect With Me
 
-- **LinkedIn:** https://www.linkedin.com/in/divyansh-chaudhary-4jul/
+- **LinkedIn:** https://www.linkedin.com/in/Aivyansh-Attrii/
 - **GitHub:** https://github.com/Divyansh-Attrii
 
 ---
